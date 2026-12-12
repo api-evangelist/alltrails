@@ -92,7 +92,7 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://alltrails.com)
+- [Website](https://www.alltrails.com)
 - [Support](https://support.alltrails.com/hc/en-us)
 - [Changelog](https://www.alltrails.com/whats-new)
 - [Blog](https://www.alltrails.com/blog)
